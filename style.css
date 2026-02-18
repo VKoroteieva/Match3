@@ -1,0 +1,31 @@
+body {
+    margin: 0; display: flex; justify-content: center; align-items: center;
+    height: 100vh; background-color: #1a1a2e; color: white;
+    font-family: sans-serif; overflow: hidden;
+}
+.screen { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.hidden { display: none !important; }
+button {
+    padding: 15px 40px; font-size: 1.2rem; cursor: pointer;
+    background: #4ecca3; border: none; border-radius: 12px;
+    color: #1a1a2e; font-weight: bold;
+}
+.grid {
+    display: grid; grid-template-columns: repeat(8, 55px);
+    grid-template-rows: repeat(8, 55px); gap: 6px;
+    background: #16213e; padding: 12px; border-radius: 15px;
+}
+.cell {
+    width: 55px; height: 55px; display: flex; justify-content: center;
+    align-items: center; cursor: pointer; border-radius: 10px;
+    background: rgba(255, 255, 255, 0.03); transition: background 0.2s;
+}
+.cell svg { width: 40px; height: 40px; pointer-events: none; }
+
+/* Ефект спалаху при спрацьовуванні бонусу */
+.bonus-flash {
+    background: rgba(255, 255, 255, 0.8) !important;
+    transition: 0.1s;
+}
+
+.stats { font-size: 1.8rem; margin-bottom: 15px; display: flex; gap: 40px; }

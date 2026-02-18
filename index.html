@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match-3 Fruit Game Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-menu" class="screen">
+        <h1>FRUIT MATCH</h1>
+        <button onclick="showLevels()">ГРАТИ</button>
+    </div>
+
+    <div id="level-menu" class="screen hidden">
+        <h2>Виберіть рівень</h2>
+        <div class="levels-container">
+            <button onclick="startGame(1)">Рівень 1</button>
+            <button onclick="startGame(2)">Рівень 2</button>
+            <button onclick="startGame(3)">Рівень 3</button>
+        </div>
+        <button class="back-btn" onclick="showMain()">Назад</button>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+        <div class="stats">
+            <div>Рахунок: <span id="score">0</span></div>
+            <div>Рівень: <span id="level-display">1</span></div>
+        </div>
+        <div id="grid" class="grid"></div>
+        <button class="back-btn" onclick="showLevels()">Вийти в меню</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
